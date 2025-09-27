@@ -1,1 +1,6 @@
-Welcome to the Visual-Compiler wiki!
+
+
+<div align="center">
+  <img src="https://github.com/COS301-SE-2025/Visual-Compiler/blob/main/assets/half-stack.png" alt="Half-Stack logo" width="300"/>
+  <h1> Welcome to the Visual-Compiler wiki! <h1> 
+</div>
